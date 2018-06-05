@@ -1,0 +1,1 @@
+Welcome to our Coding Challenge! Here, you will find a slideshow about our coding challenge as well as three versions of Langton's Ant, with the original being Dan Shiffman's version. 
