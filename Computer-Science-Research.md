@@ -9,7 +9,7 @@ John Horton Conway’s game of life is too cute to have value for such an experi
 It models the Lorentz force and <em>thermodynamics</em>. There is a Langton's ant wave equation so it can now be algebraically analysed.
 
 
-<CENTER> <img src="https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/032e20628651e5d78d40e4c506ce04981acc68b6/6-Figure2-1.png" width="400"><hr> </CENTER> 
+<CENTER> <img src="http://mathworld.wolfram.com/images/eps-gif/LangtonsAntRoad_900.gif" width="400"><hr> </CENTER> 
 
 
 One particle use is encryption by applying thermodynamic noise to a data file. Similar to setting fire to a document and storing the photon configurations. By reversing the process you a person can unburn the document and get their data back, but you must have the exact initial conditions otherwise the recovered document will be unreadable. Since chaos is sensitive to the initials starting conditions it makes a very strong encryption algorithm and does not use prime numbers.
