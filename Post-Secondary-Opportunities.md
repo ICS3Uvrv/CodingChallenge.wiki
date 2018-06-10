@@ -13,11 +13,13 @@ Many students who choose to pursue a post-secondary education that blends scienc
 
 Not only is this model used in computer science, it is also used in Biology, Chemistry, Mathematics & helps prove certain theories. 
 
+<CENTER> <img src="https://i.ytimg.com/vi/jPvBcG9ineY/maxresdefault.jpg" width="400"><hr> </CENTER> 
 
+<CENTER> <img src="http://www.gweep.net/~rocko/sufficiency/img15.gif" width="400"><hr> </CENTER>
 
-https://i.ytimg.com/vi/jPvBcG9ineY/maxresdefault.jpg
-http://www.gweep.net/~rocko/sufficiency/img15.gif
-https://ak7.picdn.net/shutterstock/videos/30161647/thumb/12.jpg
+<CENTER> <img src="https://ak7.picdn.net/shutterstock/videos/30161647/thumb/12.jpg" width="400"><hr> </CENTER>
 
-https://plus.maths.org/content/sites/plus.maths.org/files/news/2017/lizards/honeycomb.jpg
-http://science.sciencemag.org/content/311/5758/205/F4.large.jpg
+<CENTER> <img src="https://plus.maths.org/content/sites/plus.maths.org/files/news/2017/lizards/honeycomb.jpg" width="400"><hr> </CENTER>
+
+<CENTER> <img src="http://science.sciencemag.org/content/311/5758/205/F4.large.jpg" width="400"><hr> </CENTER>
+
