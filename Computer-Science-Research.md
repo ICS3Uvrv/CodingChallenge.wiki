@@ -25,5 +25,6 @@ Simulations of various kinds of complex phenomena.
 
 It is possible to construct discrete toy versions of systems that are described by intractable non-linear differential equations. These 'toy' simulations are often at least CA-like or actually are canonical <em>cellular automata</em>.
 
+Computer Science has contributed to a new branch of investigation, Chaos Theory. Chaos theory can only be fully demonstrated in the context of millions of computations. This was not practical before Computer Science and thus mathematicians in this field rely entirely on Computer Science.
 
 <CENTER> <img src="http://community.wolfram.com//c/portal/getImageAttachment?filename=angledLangton.gif&userId=21530" width="400"><hr> </CENTER> 
